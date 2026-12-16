@@ -2,6 +2,10 @@
 
 This out-of-tree teaching module takes one snapshot of the process list when loaded and writes PID, command name, and raw task state to the kernel log. It is not a continuously running monitor. The module uses the kernel's RCU-protected process-list iteration pattern.
 
+## Project website
+
+Open `site/index.html` in a browser for an interactive walkthrough, sample process table, copyable commands, and a browser-side benchmark demonstration. The website uses simulated process data; it cannot read the host process list or load a kernel module. Run the real module and benchmark from a terminal on Parrot OS as described below.
+
 ## Build on Parrot OS
 
 Run these commands on the Parrot system, not in Windows PowerShell. Install build tools and headers matching the running kernel:
